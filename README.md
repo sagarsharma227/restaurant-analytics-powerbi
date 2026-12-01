@@ -3,6 +3,7 @@
 A three-page Power BI report exploring restaurant revenue, cuisine and pricing, delivery operations, and customer loyalty.
 
 [Open the Power BI report](./Restaurant%20Analytics.pbix)
+
 [View the PDF preview](./Restaurant%20Analytics.pdf)
 
 ## Project overview
