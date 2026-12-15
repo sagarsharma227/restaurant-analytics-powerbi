@@ -110,8 +110,6 @@ Target repeat-order offers at **25–34** and **18–24** customers, maintain **
 
 ## Metric Notes
 
-- **Card Rounding**: **144.55K** orders displays as **145K**, **₹61.25M** as **₹61M**, **51.41K** restaurants as **51K**, **19.56K** customers as **20K**, and **7.39** orders/customer as **7**.
-
 - **Monthly Chart Window**: Data spans **1 Jan 2024 – 31 Oct 2026**, so Nov–Dec aggregate two years while Jan–Oct aggregate three.
 
 - **Waterfall Filter**: Page 1's Acquisition Channel waterfall excludes blank channels (\~₹1M), totaling **₹60M** vs. **₹61M** overall.
